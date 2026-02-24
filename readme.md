@@ -161,8 +161,4 @@ EndDrawing();
 
 ---
 
-## Build & Run
 
-```bat
-./run.bat
-```
